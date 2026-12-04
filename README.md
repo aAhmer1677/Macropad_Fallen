@@ -9,9 +9,9 @@ I personally made it because I firmly believe that these small devices can reall
 
 ## Images of Product
 ### 3D Designs
-<img src="assets/Keycaps.png" alt="Keycaps CAD Design" width="100">
-<img src="assets/PCB.png" alt="PCB CAD Design" width="100">
-<img src="assets/Schematics.png" alt="Schematics" width="100">
+<img src="Assets/Keycaps.png" alt="Keycaps CAD Design" width="100">
+<img src="Assets/PCB.png" alt="PCB CAD Design" width="100">
+<img src="Assets/Schematics.png" alt="Schematics" width="100">
 
 
 
