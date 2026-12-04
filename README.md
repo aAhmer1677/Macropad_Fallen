@@ -1,4 +1,4 @@
-# Smartwatch // HackClub Fallen Project
+# Macropad // HackClub Fallen Project
 
 [![Hack Club Fallen](https://img.shields.io/badge/Hack%20Club-Fallen-FF4747?style=for-the-badge)](https://fallen.hackclub.com/)
 
